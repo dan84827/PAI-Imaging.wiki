@@ -118,9 +118,10 @@ In SimSonic2D, we were able to simulate photoacoustic imaging of a cylinder and 
 	than outside. This may be a vestige of the 2D nature of the simulation.
 
 ## References
-u, M. (2006). Photoacoustic imaging in biomedicine. Retrieved May 12, 2017, from
+* [1] Xua, Minghua (2006). Photoacoustic imaging in biomedicine. Retrieved May 12, 2017, from
 http://oilab.seas.wustl.edu/epub/2006MXu-PA-Review.pdf
-[2] Xu, Minghua, and Lihong V. Wang. "Time-domain Reconstruction for Thermoacoustic
+
+* [2] Xu, Minghua, and Lihong V. Wang. "Time-domain Reconstruction for Thermoacoustic
 Tomography in a Spherical Geometry." IEEE Transactions on Medical Imaging 21.7 (2002):
 814-22. Web. 
 
