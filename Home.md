@@ -61,8 +61,8 @@ Since the pressure is proportional to the change of solid angle over time, I
    would expect the first peak to be larger in magnitude since the solid angle changes more rapidly
    intersecting a cylinder compared to a sphere. However, the second peak will be smaller in
    magnitude, since the solid angle will be decreasing slower after reaching the center of the
-   cylinder. Lastly, I expect the signal to never go to zero since I are simulating an infinite
-   cylinder and therefore there will always be an ever-decreasing signal arriving. Plugging it into the simulation, I receive a signal of what we theorized in Fig. (3). The
+   cylinder. Lastly, I expect the signal to never go to zero since I am simulating an infinite
+   cylinder and therefore there will always be an ever-decreasing signal arriving.  The
    oscillations at the end of the signal are artifacts of the simulation and finite step difference. In
    order to effectively create a uniform illumination of cylinder, I have to create a cylinder with
    an increasing absorption coefficient the further distance inside the cylinder, thereby accounting
@@ -91,7 +91,7 @@ In my simulation, I was able to reconstruct the shape of the cylinders simulated
 SimSonic2D. In the figures below, I attempt multiple types of reconstruction to see how
 parameters affect the results. In all of our simulations, the total map size is 8mm x 8mm and the
 radius of the transducer array is 4mm with 32 total transducers. Each grid step has resolution
-.02 mm and our simulation runs for 6 microseconds. All material has index of water with the
+.02 mm and my simulation runs for 6 microseconds. All material has index of water with the
 photomap having a gradient of absorption to more accurately simulate uniform illumination.
 Result layout: First figure is the geometry of the map, second figure is the photomap, third is the
 signal received by the top middle transducer, and the last figure will be the reconstruction of the
@@ -101,7 +101,7 @@ signals. The simplest case for simulation is a cylinder in the center of the map
 	which is what I simulated as well. For two cylinders, I test if the reconstruction has sufficient resolution and if the
 	accuracy decreases for non-centered cylinders. Although my signal looks the same from the
 	topmost transducer, the other transducers in the circular array have enough resolution to
-	identify each of the cylinders. The accuracy looks identical to the centered cylinder. Our final trial tests the resolution of each direction as well as a more complex image with
+	identify each of the cylinders. The accuracy looks identical to the centered cylinder. My final trial tests the resolution of each direction as well as a more complex image with
 	four cylinders. In the signal figure, the signal is more complex and the reconstruction algorithm
 	still accurately predicts the location and size of each cylinder.
 
@@ -112,7 +112,7 @@ In SimSonic2D, we were able to simulate photoacoustic imaging of a cylinder and 
 	was implemented and also unsure how to create a photoacoustic map. What I did was create a
 	very short laser pulse as well as have higher absorption coefficients the further inside the circle
 	since that method seemed to mimic total uniform illumination correctly.
-	In our reconstruction, I successfully reconstructed a centered cylinder. After that, I
+	In the reconstruction, I successfully reconstructed a centered cylinder. After that, I
 	also reconstructed two side-by-side cylinders as well as four side-by-side cylinders, each giving
 	us accurate resolution and accuracy. In reconstructing, further in the cylinder is more defined
 	than outside. This may be a vestige of the 2D nature of the simulation.
